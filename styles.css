@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+    background-color: #f4f1eb;
+}
+
+header {
+    background-color: #d8c4a5;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero img {
+width: 100%;
+max-width: 1200px;
+height:450px;
+object-fit: cover;
+display: block;
+margin: 0 auto;
+}
+
+.hero-text {
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #a47551;
+    color: white;
+    text-decoration: none;
+}
+
+.rooms {
+    margin-top: 40px;
+}
+
+.rooms h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.room-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.room-card {
+    background-color: white;
+    width: 250px;
+    padding:10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.room-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.booking {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.booking-page {
+    margin-top: 50px;
+}
+
+.booking label {
+    display: block;
+    margin-top: 10px;
+}
+
+.booking input, 
+.booking select {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+box-sizing: border-box;
+}
+
+.booking button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    background-color: #a47551;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #d8c4a5;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

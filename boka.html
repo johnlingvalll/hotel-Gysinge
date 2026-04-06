@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <title>Boka - Hotel Gysinge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Boka - Hotel Gysinge</h1>
+        <nav>
+            <a href="index.html">Start</a>
+            <a href="boka.html">Boka</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking">
+        <h2>Boka rum</h2>
+
+        <form class="booking" action="#" method="post">
+            <label for="name">Namn</label>
+            <input type="text" id="name" name="name">
+
+            <label for="emial">E-post</label>
+            <input type="email" id="email" name="email">
+
+            <label for="checkin">Incheckning</label>
+            <input type="date" id="checkin" name="checkin">
+
+            <label for="checkout">Utcheckning</label>
+            <input type="date" id="checkout" name="checkout">
+
+            <label for="guests">Antal gäster</label>
+            <input type="number" id="guests" name="guests" min="1" max="6">
+
+            <label for="roomtype">Rumstyp</label>
+            <select id="roomtype" name="roomtype">
+                <option>Enkelrum</option>
+                <option>Dubellrum</option>
+                <option>Svit</option>
+            </select>
+
+            <button type="submit">Boka nu</button>
+        </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kontakta: Hotellgysinge@hotmail.com</p>
+        <p>2026 Hotel Gysinge</p>
+    </footer>
+</body>
+</html>
